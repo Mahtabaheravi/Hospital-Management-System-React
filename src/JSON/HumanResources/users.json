@@ -1,0 +1,84 @@
+{
+  "users": [
+    {
+      "id": "USR-001",
+      "name": "Sharara Naderi",
+      "email": "shararanaderi@newlife.com",
+      "phone": "+93 703 100 100",
+      "role": "Admin",
+      "createdDate": "2024-01-10",
+      "lastLogin": "2026-12-28",
+      "status": "Active"
+    },
+    {
+      "id": "USR-002",
+      "name": "Ramin Mohseni",
+      "email": "raminmohseni@newlife.com",
+      "phone": "+93 703 200 200",
+      "role": "Admin",
+      "createdDate": "2024-02-14",
+      "lastLogin": "2026-12-26",
+      "status": "Active"
+    },
+    {
+      "id": "USR-003",
+      "name": "Dr. Mahtaba Heravi",
+      "email": "mahtabaheravi@newlife.com",
+      "phone": "+93 700 101 101",
+      "role": "Doctor",
+      "createdDate": "2024-03-01",
+      "lastLogin": "2026-12-27",
+      "status": "Active"
+    },
+    {
+      "id": "USR-004",
+      "name": "Dr. Hajar Ali Zada",
+      "email": "hajatalizada@newlife.com",
+      "phone": "+93 700 202 202",
+      "role": "Doctor",
+      "createdDate": "2024-03-01",
+      "lastLogin": "2026-12-28",
+      "status": "Active"
+    },
+    {
+      "id": "USR-005",
+      "name": "Fatima Hashimi",
+      "email": "fatimahashimi@newlife.com",
+      "phone": "+93 701 100 201",
+      "role": "Nurse",
+      "createdDate": "2024-04-18",
+      "lastLogin": "2026-12-27",
+      "status": "Active"
+    },
+    {
+      "id": "USR-006",
+      "name": "Nilofar Sultani",
+      "email": "nilofarsultani@newlife.com",
+      "phone": "+93 702 100 101",
+      "role": "Receptionist",
+      "createdDate": "2024-05-20",
+      "lastLogin": "2026-12-28",
+      "status": "Active"
+    },
+    {
+      "id": "USR-007",
+      "name": "Jawad Hosseini",
+      "email": "jawadhosseini@newlife.com",
+      "phone": "+93 704 100 100",
+      "role": "Pharmacist",
+      "createdDate": "2024-07-01",
+      "lastLogin": "2026-12-20",
+      "status": "Active"
+    },
+    {
+      "id": "USR-008",
+      "name": "Hasina Faizi",
+      "email": "hasinafaizi@newlife.com",
+      "phone": "+93 704 200 200",
+      "role": "Lab Technician",
+      "createdDate": "2024-08-09",
+      "lastLogin": "2026-11-30",
+      "status": "Inactive"
+    }
+  ]
+}

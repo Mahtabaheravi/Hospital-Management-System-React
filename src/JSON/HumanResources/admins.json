@@ -1,0 +1,19 @@
+{
+  "admins": [
+    {
+      "id": "ADM-001", "name": "Sharara Naderi", "email": "shararanaderi@newlife.com", "phone": "+93 703 100 100",
+      "adminLevel": "Super Admin", "permissions": "Full Access", "lastLogin": "2026-12-28",
+      "address": "Kabul, Karte Seh", "status": "Active"
+    },
+    {
+      "id": "ADM-002", "name": "Ramin Mohseni", "email": "raminmohseni@newlife.com", "phone": "+93 703 200 200",
+      "adminLevel": "Admin", "permissions": "Finance & Reports", "lastLogin": "2026-12-26",
+      "address": "Kabul, Khair Khana", "status": "Active"
+    },
+    {
+      "id": "ADM-003", "name": "Shabnam Yousefi", "email": "shabnamyousefi@newlife.com", "phone": "+93 703 300 300",
+      "adminLevel": "Admin", "permissions": "HR Only", "lastLogin": "2026-12-15",
+      "address": "Herat City", "status": "Inactive"
+    }
+  ]
+}

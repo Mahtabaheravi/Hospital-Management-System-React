@@ -1,0 +1,40 @@
+{
+  "nurses": [
+    {
+      "id": "NUR-001", "name": "Fatima Hashimi", "gender": "Female", "dob": "1992-03-08",
+      "qualification": "BSN", "licenseNo": "NUR-2001", "ward": "ICU", "shift": "Night",
+      "joinDate": "2018-02-01", "phone": "+93 701 100 201", "email": "fatimahashimi@newlife.com",
+      "emergencyContact": "+93 701 100 301", "salary": "500", "address": "Kabul, Karte Seh", "status": "Active"
+    },
+    {
+      "id": "NUR-002", "name": "Maryam Jafari", "gender": "Female", "dob": "1994-07-14",
+      "qualification": "BSN, Midwifery Diploma", "licenseNo": "NUR-2002", "ward": "Maternity", "shift": "Morning",
+      "joinDate": "2019-05-12", "phone": "+93 701 200 202", "email": "maryamjafari@newlife.com",
+      "emergencyContact": "+93 701 200 302", "salary": "480", "address": "Herat City", "status": "Active"
+    },
+    {
+      "id": "NUR-003", "name": "Zainab Ghulami", "gender": "Female", "dob": "1996-10-21",
+      "qualification": "Diploma in Nursing", "licenseNo": "NUR-2003", "ward": "Pediatrics", "shift": "Morning",
+      "joinDate": "2021-03-30", "phone": "+93 701 300 203", "email": "zainabghulami@newlife.com",
+      "emergencyContact": "+93 701 300 303", "salary": "420", "address": "Kabul, Khair Khana", "status": "Active"
+    },
+    {
+      "id": "NUR-004", "name": "Ali Asghar Zada", "gender": "Male", "dob": "1991-02-17",
+      "qualification": "BSN", "licenseNo": "NUR-2004", "ward": "Emergency", "shift": "Evening",
+      "joinDate": "2017-09-25", "phone": "+93 701 400 204", "email": "aliasgharzada@newlife.com",
+      "emergencyContact": "+93 701 400 304", "salary": "520", "address": "Kabul, Dasht-e-Barchi", "status": "Active"
+    },
+    {
+      "id": "NUR-005", "name": "Roqia Sadat", "gender": "Female", "dob": "1993-12-01",
+      "qualification": "Diploma in Nursing", "licenseNo": "NUR-2005", "ward": "General Ward", "shift": "Evening",
+      "joinDate": "2019-10-08", "phone": "+93 701 500 205", "email": "roqiasadat@newlife.com",
+      "emergencyContact": "+93 701 500 305", "salary": "430", "address": "Mazar-i-Sharif", "status": "On Leave"
+    },
+    {
+      "id": "NUR-006", "name": "Habiba Rahimi", "gender": "Female", "dob": "1995-05-26",
+      "qualification": "BSN", "licenseNo": "NUR-2006", "ward": "Surgery", "shift": "Night",
+      "joinDate": "2020-02-17", "phone": "+93 701 600 206", "email": "habibarahimi@newlife.com",
+      "emergencyContact": "+93 701 600 306", "salary": "490", "address": "Kandahar", "status": "Inactive"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "receptionists": [
+    {
+      "id": "REC-001",
+      "name": "Nilofar Sultani",
+      "gender": "Female",
+      "dob": "1997-05-11",
+      "desk": "Main Entrance",
+      "shift": "Morning",
+      "joinDate": "2020-07-01",
+      "phone": "+93 702 100 101",
+      "email": "nilofarsultani@newlife.com",
+      "emergencyContact": "+93 702 100 201",
+      "salary": "350",
+      "address": "Kabul, Karte Seh",
+      "status": "Inactive"
+    },
+    {
+      "id": "REC-002",
+      "name": "Hamid Zada",
+      "gender": "Male",
+      "dob": "1995-08-29",
+      "desk": "Emergency Desk",
+      "shift": "Night",
+      "joinDate": "2021-01-18",
+      "phone": "+93 702 200 102",
+      "email": "hamidzada@newlife.com",
+      "emergencyContact": "+93 702 200 202",
+      "salary": "360",
+      "address": "Kabul, Dasht-e-Barchi",
+      "status": "Active"
+    },
+    {
+      "id": "REC-003",
+      "name": "Parwana Heravi",
+      "gender": "Female",
+      "dob": "1998-02-03",
+      "desk": "OPD Desk",
+      "shift": "Evening",
+      "joinDate": "2022-04-05",
+      "phone": "+93 702 300 103",
+      "email": "parwanaheravi@newlife.com",
+      "emergencyContact": "+93 702 300 203",
+      "salary": "340",
+      "address": "Herat City",
+      "status": "Active"
+    },
+    {
+      "id": "REC-004",
+      "name": "Soheila Naderi",
+      "gender": "Female",
+      "dob": "1996-11-19",
+      "desk": "Billing Desk",
+      "shift": "Morning",
+      "joinDate": "2021-09-13",
+      "phone": "+93 702 400 104",
+      "email": "soheilanaderi@newlife.com",
+      "emergencyContact": "+93 702 400 204",
+      "salary": "370",
+      "address": "Mazar-i-Sharif",
+      "status": "On Leave"
+    }
+  ]
+}
